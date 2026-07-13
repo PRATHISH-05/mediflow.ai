@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediFlow AI - Premium Clinical Portal & Patient Suite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       PAGE 1: LANDING PAGE (PORTAL SELECTION)
+       ========================================== -->
+  <div id="page-landing" class="page active-page">
+    <div class="landing-canvas animate-slideup">
+      <header class="landing-header">
+        <div class="landing-logo">MediFlow <span>AI</span></div>
+        <nav class="landing-nav">
+          <a href="#" class="landing-nav-link" onclick="alert('Clinical Directory Sync active.')">Directory</a>
+          <a href="#" class="landing-nav-link" onclick="alert('Accessing medical reference guidelines...')">Resources</a>
+          <a href="#" class="landing-nav-link" onclick="alert('Helpdesk: contact@mediflow.io')">Support</a>
+        </nav>
+        <button class="premium-btn premium-btn-primary" id="landing-btn-login">Login</button>
+      </header>
+
+      <main class="landing-grid">
+        <!-- Portal 01: Doctor Portal -->
+        <div class="portal-box-glass">
+          <div>
+            <span class="portal-badge">CLINICAL SUITE 01</span>
+            <h2>Doctor Portal</h2>
+            <p class="portal-description">Access clinical decision support systems, review machine learning risk predictions, generate print-ready hospital reports, and manage patient admissions records.</p>
+          </div>
+          <button class="premium-btn premium-btn-yellow" id="btn-enter-clinical">Enter Clinical Portal &rarr;</button>
+        </div>
+
+        <!-- Portal 02: Patient Portal -->
+        <div class="portal-box-glass">
+          <div>
+            <span class="portal-badge">PATIENT HUB 02</span>
+            <h2>Patient Portal</h2>
+            <p class="portal-description">Access your personal health records, consult with your care team via telehealth, check off daily prescription dosages, and monitor blood sugar and pressure trends.</p>
+          </div>
+          <button class="premium-btn premium-btn-primary" id="btn-enter-patient">Access Personal Portal &rarr;</button>
+        </div>
+      </main>
+
+      <div class="stripe-footer-accent">
+        <div class="stripe-segment seg-1"></div>
+        <div class="stripe-segment seg-2"></div>
+        <div class="stripe-segment seg-3"></div>
+      </div>
+
+      <footer class="landing-footer">
+        <div>
+          <div style="font-family: var(--font-display); font-weight: 800; font-size: 1rem;">MEDIFLOW SYSTEMS</div>
+          <div style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 4px;">&copy; 2026 MediFlow AI Inc. Form follows function.</div>
+        </div>
+        <div style="display: flex; gap: 20px;">
+          <a href="#" class="landing-nav-link" style="font-size: 0.75rem;">Privacy</a>
+          <a href="#" class="landing-nav-link" style="font-size: 0.75rem;">Terms</a>
+          <a href="#" class="landing-nav-link" style="font-size: 0.75rem;">HIPAA</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 2: DOCTOR LOGIN PAGE (PREMIUM DESIGN)
+       ========================================== -->
+  <div id="page-doc-login" class="page">
+    <div class="split-login-container">
+      <!-- Premium Left Accent Block -->
+      <div class="login-accent-block doc-bg">
+        <div>
+          <div class="login-logo">MEDIFLOW CLINICAL</div>
+          <div class="login-big-header">
+            PRECISION<br>IN EVERY<br><span>PULSE.</span>
+          </div>
+        </div>
+        
+        <!-- Premium telemetry system details overlay -->
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; z-index: 5; margin-bottom: 2rem; background: rgba(0,0,0,0.5); padding: 20px; border-radius: var(--radius-lg); border: 1px solid var(--border-color); backdrop-filter: blur(8px);">
+          <div>
+            <div style="font-size: 9px; text-transform: uppercase; color: var(--accent-blue); font-weight: 700;">ACTIVE WARD LIST</div>
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; color: white;">24 Patients</div>
+          </div>
+          <div>
+            <div style="font-size: 9px; text-transform: uppercase; color: var(--accent-yellow); font-weight: 700;">CRITICAL SIGNALS</div>
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; color: var(--accent-red);">08 Alerts</div>
+          </div>
+          <div>
+            <div style="font-size: 9px; text-transform: uppercase; color: var(--text-secondary); font-weight: 700;">SECURE CHANNEL</div>
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; color: var(--accent-green);">AES-256</div>
+          </div>
+          <div>
+            <div style="font-size: 9px; text-transform: uppercase; color: var(--text-secondary); font-weight: 700;">HIPAA PROTOCOL</div>
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700; color: var(--accent-green);">ENFORCED</div>
+          </div>
+        </div>
+
+        <div>
+          <p style="font-weight: 700; text-transform: uppercase; font-size: 0.75rem;">Secure Practitioner Intake</p>
+          <p style="font-size: 0.7rem; color: var(--text-secondary); margin-top: 4px;">Session recording active. System operations synchronized.</p>
+        </div>
+      </div>
+      <div class="login-form-block">
+        <div class="login-form-card animate-slideup" style="border: 1px solid rgba(59,130,246,0.3); box-shadow: var(--glow-blue);">
+          <div>
+            <h2>Doctor Login</h2>
+            <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 4px;">Enter credentials to open hospital dashboard.</p>
+          </div>
+          
+          <div class="premium-input-group">
+            <label>Professional ID / Email</label>
+            <input type="text" class="premium-input" id="doc-login-id" value="DR-9923481">
+          </div>
+
+          <div class="premium-input-group">
+            <label>Password</label>
+            <input type="password" class="premium-input" id="doc-login-pass" value="••••••••">
+          </div>
+
+          <label style="display: flex; align-items: center; gap: 8px; font-size: 0.75rem; font-weight: 700; cursor: pointer; text-transform: uppercase;">
+            <input type="checkbox" checked style="width: 16px; height: 16px; accent-color: var(--accent-blue);">
+            Remember this machine
+          </label>
+
+          <button class="premium-btn premium-btn-yellow" id="btn-submit-doc-login" style="width: 100%;">Enter Portal &rarr;</button>
+
+          <div class="login-warning-box" style="border-radius: var(--radius-md);">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="flex-shrink:0;"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <div>
+              HIPAA SECURITY STANDARD COMPLIANCE MANDATED. ALL FILE TRANSFERS AND HEALTH RECORD DECRYPTION SCHEMES ARE MONITORED BY ST. JUDE HEALTH AUDITING DEPT.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 3: PATIENT LOGIN PAGE
+       ========================================== -->
+  <div id="page-pat-login" class="page">
+    <div class="split-login-container">
+      <div class="login-accent-block pat-bg">
+        <div class="login-logo">MEDIFLOW HEALTH</div>
+        <div class="login-big-header">
+          YOUR HEALTH<br><span>JOURNEY.</span>
+        </div>
+        <div style="display: flex; gap: 1rem; z-index: 5;">
+          <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-color); padding: 8px 12px; border-radius: var(--radius-md); text-align: center;">
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700;">2.4k</div>
+            <div style="font-size: 8px; text-transform: uppercase; color: var(--text-secondary); font-weight: 700;">Active</div>
+          </div>
+          <div style="background: rgba(255,255,255,0.03); border: 1px solid var(--border-color); padding: 8px 12px; border-radius: var(--radius-md); text-align: center;">
+            <div style="font-family: var(--font-mono); font-size: 1.15rem; font-weight: 700;">99.9%</div>
+            <div style="font-size: 8px; text-transform: uppercase; color: var(--text-secondary); font-weight: 700;">Uptime</div>
+          </div>
+        </div>
+      </div>
+      <div class="login-form-block">
+        <div class="login-form-card animate-slideup" style="border: 1px solid rgba(251,191,36,0.3); box-shadow: var(--glow-yellow);">
+          <div>
+            <h2>Patient Login</h2>
+            <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 4px;">Enter details to access your personal dashboard.</p>
+          </div>
+
+          <div class="premium-input-group">
+            <label>Email Address</label>
+            <input type="email" class="premium-input" id="pat-login-email" value="emily.thorne@mediflow.io">
+          </div>
+
+          <div class="premium-input-group">
+            <label>Password</label>
+            <input type="password" class="premium-input" id="pat-login-pass" value="••••••••">
+          </div>
+
+          <button class="premium-btn premium-btn-primary" id="btn-submit-pat-login" style="width: 100%;">Sign In &rarr;</button>
+
+          <div style="text-align: center; font-size: 0.7rem; color: var(--text-secondary); font-weight: 700; text-transform: uppercase; margin: 4px 0;">OR CONTINUE WITH</div>
+
+          <button class="premium-btn premium-btn-secondary" style="width: 100%;" onclick="alert('Authenticating with secure Google credential client...')">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right: 6px;"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+            Sign in with Google
+          </button>
+
+          <div style="text-align: center; font-size: 0.75rem; font-weight: 700; margin-top: 8px;">
+            New to MediFlow? <a href="#" style="color: var(--accent-blue); text-decoration: underline;" onclick="alert('Redirecting to secure signup forms...')">CREATE ACCOUNT</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 4: DOCTOR PORTAL - OVERVIEW
+       ========================================== -->
+  <div id="page-doc-overview" class="page">
+    <div class="dashboard-layout">
+      <!-- Left Sidebar Nav -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo">MediFlow <span>Clinical</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link active" data-target="page-doc-overview">Overview</a>
+            <a class="sidebar-link" data-target="page-doc-patients">Patients Registry</a>
+            <a class="sidebar-link" data-target="page-doc-predictor">ML Risk Predictor</a>
+            <a class="sidebar-link" data-target="page-doc-report-creator">Report Creator</a>
+            <a class="sidebar-link" data-target="page-doc-assistant-chat">AI Assistant Chat</a>
+            <a class="sidebar-link" data-target="page-doc-settings">Settings</a>
+          </nav>
+        </div>
+        
+        <div class="premium-sidebar-profile-box">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div class="sidebar-profile">
+            <div style="display:flex; align-items:center; gap:12px;">
+              <div class="profile-avatar">JS</div>
+              <div class="profile-info">
+                <h4 id="doc-sidebar-name">Dr. Julian Schmidt</h4>
+                <p id="doc-sidebar-status"><span class="status-dot available" id="doc-sidebar-status-dot"></span><span id="doc-sidebar-status-text">Available</span> &bull; Room 408</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Dashboard Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>Doctor Dashboard: Overview</h1>
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; background: rgba(59, 130, 246, 0.1); border: 1px solid rgba(59, 130, 246, 0.2); padding: 6px 12px; border-radius: var(--radius-sm); color: var(--accent-blue);">
+            FACILITY ID: STJ-METABOLIC
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="dashboard-grid">
+            
+            <!-- Hero details text -->
+            <div class="col-8" style="display: flex; flex-direction: column; justify-content: center; gap: 8px;">
+              <h2 style="font-size: 2.25rem; font-weight: 800;">Clinical Registry Overview</h2>
+              <p style="color: var(--text-secondary); font-size: 0.9rem;">Real-time management of active ward admissions, patient file indexing, and ML predictive diagnostics.</p>
+            </div>
+
+            <!-- Stats sidebar widgets -->
+            <div class="col-4" style="display: flex; gap: 12px;">
+              <div class="metric-box-flat yellow" style="flex: 1; border-radius: var(--radius-lg); border: 1px solid var(--border-color); padding: 1.25rem;">
+                <div class="num" id="total-patients-stat">24</div>
+                <div class="lbl">Active Patients</div>
+              </div>
+              <div class="metric-box-flat" style="flex: 1; border-radius: var(--radius-lg); border: 1px solid var(--border-color); padding: 1.25rem; background: var(--bg-secondary);">
+                <div class="num">08</div>
+                <div class="lbl">Critical Signals</div>
+              </div>
+            </div>
+
+            <!-- Left column content -->
+            <div class="col-8" style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <!-- Report synthesis launch card -->
+              <div class="glass-card animate-slideup" style="background: linear-gradient(135deg, rgba(20,24,38,0.8), rgba(9,10,15,0.9)); border-color: rgba(59, 130, 246, 0.25);">
+                <div style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 2rem; align-items: center;">
+                  <div>
+                    <span style="font-family: var(--font-mono); font-size: 0.65rem; background: var(--accent-blue); padding: 2px 6px; border-radius: var(--radius-sm); font-weight: 700;">AI INTEGRATION</span>
+                    <h3 style="font-size: 1.5rem; margin-top: 10px;">Evaluate Patients via ML Predictor</h3>
+                    <p style="font-size: 0.85rem; color: var(--text-secondary); margin-top: 6px;">Input patient clinical parameters directly into our diagnostic models to render risk levels, SHAP features attributions, and clinical charts.</p>
+                    <button class="premium-btn premium-btn-yellow" onclick="showPage('page-doc-predictor')" style="margin-top: 1.5rem;">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right: 6px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                      Open ML Risk Predictor
+                    </button>
+                  </div>
+                  <div style="width:100%; height:120px; border-radius: var(--radius-md); border: 1px solid var(--border-color); background: repeating-linear-gradient(45deg, #11141e, #11141e 10px, #161c28 10px, #161c28 20px); display: flex; align-items: center; justify-content: center; font-family: var(--font-mono); font-size: 0.7rem; color: var(--text-muted);">
+                    [ML-DIAGNOSTICS V4.2 ACTIVE]
+                  </div>
+                </div>
+              </div>
+
+              <!-- Admissions table -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">
+                    <span style="display:inline-block; width:6px; height:6px; border-radius:50%; background: var(--accent-blue); box-shadow: var(--glow-blue);"></span>
+                    Active Ward Admissions
+                  </div>
+                </div>
+                <table class="admissions-table">
+                  <thead>
+                    <tr>
+                      <th>Patient Name</th>
+                      <th>Room & Wing</th>
+                      <th>Telemetry Status</th>
+                      <th>Risk Evaluation</th>
+                    </tr>
+                  </thead>
+                  <tbody id="admissions-list-body">
+                    <!-- Loaded dynamically in app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Right column content -->
+            <div class="col-4" style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <!-- CSS Bar Chart Recovery Index -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Admissions Recovery Rate</div>
+                </div>
+                <div class="bar-chart-container">
+                  <div class="bar-col">
+                    <div class="bar-fill" style="height: 40px;"></div>
+                    <span class="bar-lbl">Mon</span>
+                  </div>
+                  <div class="bar-col">
+                    <div class="bar-fill warning" style="height: 70px;"></div>
+                    <span class="bar-lbl">Tue</span>
+                  </div>
+                  <div class="bar-col">
+                    <div class="bar-fill" style="height: 55px;"></div>
+                    <span class="bar-lbl">Wed</span>
+                  </div>
+                  <div class="bar-col">
+                    <div class="bar-fill danger" style="height: 95px;"></div>
+                    <span class="bar-lbl">Thu</span>
+                  </div>
+                  <div class="bar-col">
+                    <div class="bar-fill" style="height: 45px;"></div>
+                    <span class="bar-lbl">Fri</span>
+                  </div>
+                  <div class="bar-col">
+                    <div class="bar-fill" style="height: 80px;"></div>
+                    <span class="bar-lbl">Sat</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Conversations -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Attending Conversations</div>
+                </div>
+                <div class="chat-convo-list">
+                  <div class="chat-convo-item" onclick="alert('Opening chat dialogue with Nurse Robinson...')">
+                    <div class="chat-convo-avatar yellow">RN</div>
+                    <div class="chat-convo-details">
+                      <h5>Nurse Robinson</h5>
+                      <p>"Marcus's blood sugar readings rose to 214..."</p>
+                    </div>
+                  </div>
+                  <div class="chat-convo-item" onclick="alert('Opening chat dialogue with Dr. Lopez...')">
+                    <div class="chat-convo-avatar blue">DL</div>
+                    <div class="chat-convo-details">
+                      <h5>Dr. Lopez (Radiology)</h5>
+                      <p>"MRI scan folders dispatched to patient card."</p>
+                    </div>
+                  </div>
+                </div>
+                <button class="premium-btn premium-btn-secondary" style="width: 100%; margin-top: 10px; font-size: 0.75rem;" onclick="alert('Syncing clinical chat channels...')">View All Conversations</button>
+              </div>
+
+              <!-- Report Creator banner action link -->
+              <div class="glass-card" style="background: rgba(37,99,235,0.06); border-color: rgba(37,99,235,0.25);">
+                <h4 style="font-size: 0.95rem; font-family: var(--font-display); font-weight: 700;">HOSPITAL PDF EXPORTER</h4>
+                <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 4px;">Construct formal hospital clinical report print sheets with custom diagnostic notes.</p>
+                <button class="premium-btn premium-btn-primary" style="width:100%; margin-top: 12px; box-shadow: none;" onclick="showPage('page-doc-report-creator')">Open Report Creator</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 5: DOCTOR PORTAL - PATIENTS REGISTRY & CREATOR
+       ========================================== -->
+  <div id="page-doc-patients" class="page">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo">MediFlow <span>Clinical</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link" data-target="page-doc-overview">Overview</a>
+            <a class="sidebar-link active" data-target="page-doc-patients">Patients Registry</a>
+            <a class="sidebar-link" data-target="page-doc-predictor">ML Risk Predictor</a>
+            <a class="sidebar-link" data-target="page-doc-report-creator">Report Creator</a>
+            <a class="sidebar-link" data-target="page-doc-assistant-chat">AI Assistant Chat</a>
+            <a class="sidebar-link" data-target="page-doc-settings">Settings</a>
+          </nav>
+        </div>
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="profile-avatar">JS</div>
+            <div class="profile-info">
+              <h4 id="doc-sidebar-name-patients">Dr. Julian Schmidt</h4>
+              <p id="doc-sidebar-status-patients"><span class="status-dot available" id="doc-sidebar-status-dot-patients"></span><span id="doc-sidebar-status-text-patients">Available</span></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>Patients Registry</h1>
+          <div style="font-size:0.75rem; font-family:var(--font-mono); border:1px solid var(--border-color); padding:4px 8px; border-radius:var(--radius-sm);">
+            SECURE EHR PROTOCOL
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="dashboard-grid">
+            
+            <!-- Left panel: Patients List -->
+            <div class="col-8">
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Attending Patient List</div>
+                </div>
+                <table class="admissions-table">
+                  <thead>
+                    <tr>
+                      <th>Patient Name</th>
+                      <th>Age</th>
+                      <th>Sex</th>
+                      <th>Chronic History Summary</th>
+                      <th>Select</th>
+                    </tr>
+                  </thead>
+                  <tbody id="patients-list-table-body">
+                    <!-- Injected dynamically in app.js -->
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Right panel: Patient Creator Form -->
+            <div class="col-4">
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Register New Patient</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 14px;">
+                  <div class="premium-input-group">
+                    <label>Patient Full Name</label>
+                    <input type="text" class="premium-input" id="new-pat-name" placeholder="e.g. Emily Thorne">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Age</label>
+                    <input type="number" class="premium-input" id="new-pat-age" placeholder="e.g. 44">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Biological Sex</label>
+                    <select class="premium-select" id="new-pat-sex">
+                      <option value="Female">Female</option>
+                      <option value="Male">Male</option>
+                      <option value="Other">Other</option>
+                    </select>
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Medical History / Diagnoses</label>
+                    <input type="text" class="premium-input" id="new-pat-history" placeholder="e.g. Type 2 Diabetes, Hypertension">
+                  </div>
+                  <button class="premium-btn premium-btn-yellow" id="btn-register-new-patient" style="margin-top: 10px;">
+                    Register Patient Card
+                  </button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 6: DOCTOR PORTAL - ML RISK PREDICTOR
+       ========================================== -->
+  <div id="page-doc-predictor" class="page">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo">MediFlow <span>Clinical</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link" data-target="page-doc-overview">Overview</a>
+            <a class="sidebar-link" data-target="page-doc-patients">Patients Registry</a>
+            <a class="sidebar-link active" data-target="page-doc-predictor">ML Risk Predictor</a>
+            <a class="sidebar-link" data-target="page-doc-report-creator">Report Creator</a>
+            <a class="sidebar-link" data-target="page-doc-assistant-chat">AI Assistant Chat</a>
+            <a class="sidebar-link" data-target="page-doc-settings">Settings</a>
+          </nav>
+        </div>
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="profile-avatar">JS</div>
+            <div class="profile-info">
+              <h4 id="doc-sidebar-name-predictor">Dr. Julian Schmidt</h4>
+              <p id="doc-sidebar-status-predictor"><span class="status-dot available" id="doc-sidebar-status-dot-predictor"></span><span id="doc-sidebar-status-text-predictor">Available</span></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>ML Decision Support & Risk Profiler</h1>
+          <div style="font-size:0.75rem; font-family:var(--font-mono); border:1px solid var(--border-color); padding:4px 8px; border-radius:var(--radius-sm); background:rgba(251,191,36,0.1); color:var(--accent-yellow);">
+            PREDICTIVE MODEL: METABOLIC-NET v2.0
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="ml-predictor-dashboard">
+            
+            <!-- Left panel: Telemetry Inputs Form -->
+            <div class="glass-card animate-slideup">
+              <div class="card-header-bar">
+                <div class="card-header-title">Lab Telemetry Form</div>
+              </div>
+              <div style="display: flex; flex-direction: column; gap: 12px;">
+                <div class="premium-input-group">
+                  <label>Select Active Patient</label>
+                  <select class="premium-select" id="ml-input-patient-select">
+                    <!-- Loaded dynamically in app.js -->
+                  </select>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                  <div class="premium-input-group">
+                    <label>Fasting Glucose (mg/dL)</label>
+                    <input type="number" class="premium-input" id="ml-input-glucose" value="214">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>HbA1c Concentration (%)</label>
+                    <input type="number" step="0.1" class="premium-input" id="ml-input-hba1c" value="8.5">
+                  </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                  <div class="premium-input-group">
+                    <label>Systolic Blood Pressure (mmHg)</label>
+                    <input type="number" class="premium-input" id="ml-input-sysbp" value="148">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Diastolic Blood Pressure (mmHg)</label>
+                    <input type="number" class="premium-input" id="ml-input-diabp" value="95">
+                  </div>
+                </div>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                  <div class="premium-input-group">
+                    <label>eGFR Rate (mL/min)</label>
+                    <input type="number" class="premium-input" id="ml-input-egfr" value="58">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Patient Age (Years)</label>
+                    <input type="number" class="premium-input" id="ml-input-age" value="44">
+                  </div>
+                </div>
+                <button class="premium-btn premium-btn-primary" id="btn-run-ml-prediction" style="margin-top: 10px;">
+                  Run ML Risk Evaluation
+                </button>
+              </div>
+            </div>
+
+            <!-- Right panel: Risk Results & Dynamic SVG Graph -->
+            <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <!-- Score Card -->
+              <div class="glass-card" id="ml-results-card" style="border-color: var(--accent-red);">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Diagnostic Risk Scoring</div>
+                </div>
+                
+                <div class="risk-gauge-box">
+                  <div class="risk-circle-outer">
+                    <svg width="140" height="140">
+                      <circle class="risk-circle-bg" cx="70" cy="70" r="60" />
+                      <circle class="risk-circle-fill" id="ml-svg-risk-ring" cx="70" cy="70" r="60" style="stroke: var(--accent-red); stroke-dashoffset: 62.8;" />
+                    </svg>
+                    <div class="risk-score-text" id="ml-text-risk-score">8.2</div>
+                  </div>
+                  <h4 style="margin-top: 15px; font-size: 1.15rem;" id="ml-text-risk-level">METABOLIC RISK: HIGH</h4>
+                  <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 4px;" id="ml-text-confidence">Model classification confidence: 92%</p>
+                </div>
+
+                <!-- Feature list -->
+                <div class="feature-list">
+                  <div style="font-size: 0.7rem; color: var(--text-secondary); font-weight: 700; text-transform: uppercase;">Top Risk Contributors (SHAP values):</div>
+                  <div class="feature-row">
+                    <span>HbA1c Elevate (&gt;8.0)</span>
+                    <span style="color: var(--accent-red);" id="shap-hba1c">+45.2% &uarr;</span>
+                  </div>
+                  <div class="feature-row">
+                    <span>Ambulatory Blood Pressure (&gt;140)</span>
+                    <span style="color: var(--accent-red);" id="shap-bp">+24.1% &uarr;</span>
+                  </div>
+                  <div class="feature-row">
+                    <span>eGFR Kidney Strain (&lt;60)</span>
+                    <span style="color: var(--accent-yellow);" id="shap-egfr">+9.9% &uarr;</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Recommendation Card -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">AI Clinical Recommendations</div>
+                </div>
+                <ul id="ml-recommendations-list" style="font-size: 0.8rem; padding-left: 20px; display: flex; flex-direction: column; gap: 8px;">
+                  <li>Flag patient file for high-risk Type 2 Diabetes clinical track.</li>
+                  <li>Incorporate SGLT2 inhibitor therapeutic support alongside Metformin.</li>
+                  <li>Schedule renal biochemistry panel in 30 days due to eGFR boundary limits (58).</li>
+                </ul>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 7: DOCTOR PORTAL - REPORT CREATOR
+       ========================================== -->
+  <div id="page-doc-report-creator" class="page">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo">MediFlow <span>Clinical</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link" data-target="page-doc-overview">Overview</a>
+            <a class="sidebar-link" data-target="page-doc-patients">Patients Registry</a>
+            <a class="sidebar-link" data-target="page-doc-predictor">ML Risk Predictor</a>
+            <a class="sidebar-link active" data-target="page-doc-report-creator">Report Creator</a>
+            <a class="sidebar-link" data-target="page-doc-assistant-chat">AI Assistant Chat</a>
+            <a class="sidebar-link" data-target="page-doc-settings">Settings</a>
+          </nav>
+        </div>
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="profile-avatar">JS</div>
+            <div class="profile-info">
+              <h4 id="doc-sidebar-name-reports">Dr. Julian Schmidt</h4>
+              <p id="doc-sidebar-status-reports"><span class="status-dot available" id="doc-sidebar-status-dot-reports"></span><span id="doc-sidebar-status-text-reports">Available</span></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>Report Exporter</h1>
+          <div style="font-size:0.75rem; font-family:var(--font-mono); border:1px solid var(--border-color); padding:4px 8px; border-radius:var(--radius-sm);">
+            PDF DISPATCH DESK
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="dashboard-grid">
+            
+            <!-- Main Form Card -->
+            <div class="col-8">
+              <div class="glass-card animate-slideup">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Enter Clinical Report Specifications</div>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 16px;">
+                  <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px;">
+                    <div class="premium-input-group">
+                      <label>Attending Doctor Name</label>
+                      <input type="text" class="premium-input" id="rep-doc-name" value="Dr. Julian Schmidt, MD">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Facility Department</label>
+                      <input type="text" class="premium-input" id="rep-department" value="Cardio-Metabolic Division, St. Jude Hospital">
+                    </div>
+                  </div>
+
+                  <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px;">
+                    <div class="premium-input-group">
+                      <label>Select Patient File</label>
+                      <select class="premium-select" id="rep-patient-select">
+                        <!-- Loaded dynamically in app.js -->
+                      </select>
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Patient Date of Birth</label>
+                      <input type="text" class="premium-input" id="rep-pat-dob" value="1982-11-14">
+                    </div>
+                  </div>
+
+                  <div style="font-size: 0.75rem; color: var(--text-secondary); font-weight: 700; text-transform: uppercase; margin-top: 6px; border-bottom: 1px solid var(--border-color); padding-bottom: 4px;">Lab Telemetry Readings</div>
+
+                  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;">
+                    <div class="premium-input-group">
+                      <label>Fasting Glucose (mg/dL)</label>
+                      <input type="number" class="premium-input" id="rep-val-glucose" value="214">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>HbA1c (%)</label>
+                      <input type="number" step="0.1" class="premium-input" id="rep-val-hba1c" value="8.5">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Systolic BP (mmHg)</label>
+                      <input type="number" class="premium-input" id="rep-val-sysbp" value="148">
+                    </div>
+                  </div>
+
+                  <div style="display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px;">
+                    <div class="premium-input-group">
+                      <label>eGFR Rate (mL/min)</label>
+                      <input type="number" class="premium-input" id="rep-val-egfr" value="58">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Ferritin Level (ng/mL)</label>
+                      <input type="number" class="premium-input" id="rep-val-ferritin" value="12">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>B-Type Natriuretic (pg/mL)</label>
+                      <input type="number" class="premium-input" id="rep-val-bnp" value="420">
+                    </div>
+                  </div>
+
+                  <div class="premium-input-group">
+                    <label>Clinical Notes / Diagnostic Summary</label>
+                    <textarea class="premium-input" id="rep-val-summary" style="height: 80px; resize: none;">Patient presents severe chronic glycemic stress indicating active progression of Type 2 Diabetes. Concurrent Stage 2 Hypertension exacerbates cardiovascular hazard profiling. Nephropathy markers warrant early diagnostic screening.</textarea>
+                  </div>
+
+                  <button class="premium-btn premium-btn-yellow" id="btn-trigger-pdf-print" style="margin-top: 10px;">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" style="margin-right: 6px;"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                    Print Hospital Report (PDF)
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Info Panel -->
+            <div class="col-4">
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">PDF Print Specifications</div>
+                </div>
+                <div style="font-size: 0.8rem; line-height: 1.5; display: flex; flex-direction: column; gap: 10px;">
+                  <p><strong>Hospital Format Output:</strong> Clicking print compiles raw telemetry values and diagnostic assessments into a formal medical letterhead template.</p>
+                  <p style="background: rgba(255,255,255,0.02); padding: 8px; border-left: 2px solid var(--accent-blue); border-radius: var(--radius-sm);">
+                    Make sure to select <em>"Save as PDF"</em> or send to physical printing stations via your browser dialog options.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 8: DOCTOR PORTAL - AI ASSISTANT CHAT
+       ========================================== -->
+  <div id="page-doc-assistant-chat" class="page">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo">MediFlow <span>Clinical</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link" data-target="page-doc-overview">Overview</a>
+            <a class="sidebar-link" data-target="page-doc-patients">Patients Registry</a>
+            <a class="sidebar-link" data-target="page-doc-predictor">ML Risk Predictor</a>
+            <a class="sidebar-link" data-target="page-doc-report-creator">Report Creator</a>
+            <a class="sidebar-link active" data-target="page-doc-assistant-chat">AI Assistant Chat</a>
+            <a class="sidebar-link" data-target="page-doc-settings">Settings</a>
+          </nav>
+        </div>
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="profile-avatar">JS</div>
+            <div class="profile-info">
+              <h4 id="doc-sidebar-name-chat">Dr. Julian Schmidt</h4>
+              <p id="doc-sidebar-status-chat"><span class="status-dot available" id="doc-sidebar-status-dot-chat"></span><span id="doc-sidebar-status-text-chat">Available</span></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>Clinical Decision Support Bot</h1>
+          <div style="font-size:0.75rem; font-family:var(--font-mono); border:1px solid var(--border-color); padding:4px 8px; border-radius:var(--radius-sm); color:var(--accent-blue);">
+            AI CONNECTED
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="dashboard-grid">
+            <div class="col-8">
+              <div class="glass-card" style="height: 480px; display: flex; flex-direction: column; justify-content: space-between;">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Diagnostic Assistant Chat</div>
+                </div>
+
+                <div id="doc-assistant-chat-log" style="flex: 1; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; padding-bottom: 12px; font-size: 0.85rem;">
+                  <div style="background: rgba(255,255,255,0.03); padding: 10px; border-radius: var(--radius-md); border: 1px solid var(--border-color);">
+                    <strong>Assistant:</strong> Hello Dr. Schmidt! I am your clinical support bot, indexed with ADA diabetes and KDIGO renal guidelines. You can query drug interactions, recommend therapy pathways, or summarize patient telemetry.
+                  </div>
+                </div>
+
+                <div style="display: flex; gap: 8px; border-top: 1px solid var(--border-color); padding-top: 12px;">
+                  <input type="text" id="doc-assistant-chat-input" placeholder="Query guidelines e.g. 'ADA therapeutic metformin protocol'..." style="flex: 1; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); padding: 10px; border-radius: var(--radius-md); color: white;">
+                  <button class="premium-btn premium-btn-primary" id="btn-doc-assistant-send">Send</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Info Panel: Query recommendations -->
+            <div class="col-4">
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Suggested Clinical Queries</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <button class="premium-btn premium-btn-secondary" style="font-size: 0.75rem; text-align: left;" onclick="triggerDocChatSuggestion('Summarize Emily Thorne case file')">Summarize Emily Thorne case file</button>
+                  <button class="premium-btn premium-btn-secondary" style="font-size: 0.75rem; text-align: left;" onclick="triggerDocChatSuggestion('Explain renal borders limits')">Explain renal borders limits</button>
+                  <button class="premium-btn premium-btn-secondary" style="font-size: 0.75rem; text-align: left;" onclick="triggerDocChatSuggestion('ADA treatment pathways for HbA1c 8.5%')">ADA treatment pathways for HbA1c 8.5%</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 9: DOCTOR PORTAL - PROFILE & CLINIC SETTINGS EDITOR
+       ========================================== -->
+  <div id="page-doc-settings" class="page">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo">MediFlow <span>Clinical</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link" data-target="page-doc-overview">Overview</a>
+            <a class="sidebar-link" data-target="page-doc-patients">Patients Registry</a>
+            <a class="sidebar-link" data-target="page-doc-predictor">ML Risk Predictor</a>
+            <a class="sidebar-link" data-target="page-doc-report-creator">Report Creator</a>
+            <a class="sidebar-link" data-target="page-doc-assistant-chat">AI Assistant Chat</a>
+            <a class="sidebar-link active" data-target="page-doc-settings">Settings</a>
+          </nav>
+        </div>
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="profile-avatar">JS</div>
+            <div class="profile-info">
+              <h4 id="doc-sidebar-name-settings">Dr. Julian Schmidt</h4>
+              <p id="doc-sidebar-status-settings"><span class="status-dot available" id="doc-sidebar-status-dot-settings"></span><span id="doc-sidebar-status-text-settings">Available</span></p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>Clinic Profile Settings</h1>
+          <div style="font-size:0.75rem; font-family:var(--font-mono); border:1px solid var(--border-color); padding:4px 8px; border-radius:var(--radius-sm);">
+            PRACTITIONER SETTINGS
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="dashboard-grid">
+            <div class="col-8">
+              <div class="glass-card animate-slideup">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Edit Attending Doctor Profile</div>
+                </div>
+                
+                <div style="display: flex; flex-direction: column; gap: 16px;">
+                  <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px;">
+                    <div class="premium-input-group">
+                      <label>Practitioner Full Name</label>
+                      <input type="text" class="premium-input" id="edit-doc-name" value="Dr. Julian Schmidt">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Attending Specialty</label>
+                      <input type="text" class="premium-input" id="edit-doc-specialty" value="Senior Cardiologist">
+                    </div>
+                  </div>
+
+                  <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px;">
+                    <div class="premium-input-group">
+                      <label>Hospital Department</label>
+                      <input type="text" class="premium-input" id="edit-doc-dept" value="Cardio-Metabolic Division">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Consultation Room / Office</label>
+                      <input type="text" class="premium-input" id="edit-doc-room" value="Room 408">
+                    </div>
+                  </div>
+
+                  <div class="premium-input-group">
+                    <label>Active Duty Status</label>
+                    <select class="premium-select" id="edit-doc-status">
+                      <option value="available">Available (Green Marker)</option>
+                      <option value="surgery">In Surgery (Red Marker)</option>
+                      <option value="oncall">On Call (Yellow Marker)</option>
+                    </select>
+                  </div>
+
+                  <button class="premium-btn premium-btn-yellow" id="btn-save-doc-profile" style="margin-top: 10px;">
+                    Save Profile Changes
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Info Panel -->
+            <div class="col-4">
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Clinic Telemetry Info</div>
+                </div>
+                <div style="font-size: 0.8rem; line-height: 1.5; display: flex; flex-direction: column; gap: 10px;">
+                  <p><strong>Status Marker Sync:</strong> Updating your Duty Status automatically updates the colored status indicator light in all sidebars, informing nurses and ER triage.</p>
+                  <p><strong>License Status:</strong> Certified Active (License #MED-4492-2026)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       PAGE 10: PATIENT PORTAL DASHBOARD
+       ========================================== -->
+  <div id="page-pat-overview" class="page">
+    <div class="dashboard-layout">
+      <!-- Sidebar -->
+      <aside class="premium-sidebar">
+        <div>
+          <div class="sidebar-logo" style="color: var(--accent-yellow); text-shadow: var(--glow-yellow);">MediFlow <span>Patient</span></div>
+          <nav class="sidebar-menu">
+            <a class="sidebar-link active" onclick="alert('Accessing health center portal...')">Health Center</a>
+            <a class="sidebar-link" onclick="alert('Decrypting private lab report files...')">My Records</a>
+            <a class="sidebar-link" onclick="alert('Syncing health companion chatbot...')">AI Companion</a>
+          </nav>
+        </div>
+
+        <div class="sidebar-profile">
+          <div class="sidebar-profile-actions" style="margin-bottom: 8px; width: 100%;">
+            <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 6px 12px;" onclick="showPage('page-landing')">Logout / Exit</button>
+          </div>
+          <div style="display:flex; align-items:center; gap:12px;">
+            <div class="profile-avatar" style="background-color: var(--accent-yellow); color: #000; box-shadow: var(--glow-yellow);">ET</div>
+            <div class="profile-info">
+              <h4 id="pat-sidebar-name">Emily Thorne</h4>
+              <p id="pat-sidebar-id">ID: #904-ET</p>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- Viewport -->
+      <div class="dashboard-viewport">
+        <header class="dashboard-header">
+          <h1>My Health Hub</h1>
+          <div style="font-family: var(--font-mono); font-size: 0.75rem; border: 1px solid var(--border-color); padding: 4px 8px; border-radius: var(--radius-sm); color: var(--accent-green);">
+            EHR DISPATCH: CONNECTED
+          </div>
+        </header>
+
+        <div class="dashboard-scroll">
+          <div class="dashboard-grid">
+            
+            <!-- Health Score Card -->
+            <div class="glass-card col-12 animate-slideup" style="display: flex; align-items: center; justify-content: space-between;">
+              <div style="display: flex; align-items: center; gap: 20px;">
+                <div style="position: relative; width: 70px; height: 70px;">
+                  <svg width="70" height="70" style="transform: rotate(-90deg);">
+                    <circle cx="35" cy="35" r="30" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="6" />
+                    <circle cx="35" cy="35" r="30" fill="none" stroke="var(--accent-green)" stroke-width="6" id="pat-radial-health-ring" stroke-dasharray="188.4" stroke-dashoffset="41.4" stroke-linecap="round" />
+                  </svg>
+                  <div style="position: absolute; top:50%; left:50%; transform:translate(-50%, -50%); font-family: var(--font-mono); font-weight: 700; font-size: 1.15rem;" id="pat-text-health-score">78</div>
+                </div>
+                <div>
+                  <h3>My Health Score</h3>
+                  <p style="font-size: 0.8rem; color: var(--text-secondary); margin-top: 2px;">Metabolic levels are normal, but blood sugar trends should be logged daily.</p>
+                </div>
+              </div>
+              <button class="premium-btn premium-btn-yellow" onclick="alert('Displaying clinical diagnostic statistics history...')">View Logs</button>
+            </div>
+
+            <!-- Health Warning Banner -->
+            <div class="glass-card col-12" style="background: rgba(251,191,36,0.06); border-color: rgba(251,191,36,0.25); display: none;" id="pat-crit-sugar-warning">
+              <div style="font-weight: 900; font-size: 0.8rem; color: var(--accent-red); text-transform: uppercase; display: flex; align-items: center; gap: 6px;">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                CRITICAL VALUE DETECTED: Extreme Glucose Levels
+              </div>
+              <p style="font-size: 0.75rem; color: var(--text-primary); margin-top: 4px;">Recent vitals log registered critically high blood sugar: <strong id="pat-crit-sugar-val">290 mg/dL</strong>. Please rest, drink water, verify Metformin dose, and contact your clinic team immediately.</p>
+            </div>
+
+            <!-- Left Grid -->
+            <div class="col-8" style="display: flex; flex-direction: column; gap: 1.5rem;">
+              <!-- Trends Chart Card -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">My Health Metrics Telemetry</div>
+                  <div style="display: flex; gap: 6px;">
+                    <button class="premium-btn" id="pat-chart-tab-bp" style="padding: 4px 10px; font-size: 0.7rem; box-shadow: none; background: var(--accent-yellow); color: #000;">BP</button>
+                    <button class="premium-btn" id="pat-chart-tab-glucose" style="padding: 4px 10px; font-size: 0.7rem; box-shadow: none; background: transparent; color: white; border: 1px solid var(--border-color);">Sugar</button>
+                    <button class="premium-btn" id="pat-chart-tab-weight" style="padding: 4px 10px; font-size: 0.7rem; box-shadow: none; background: transparent; color: white; border: 1px solid var(--border-color);">Weight</button>
+                  </div>
+                </div>
+                <div id="pat-svg-viewport" style="height: 180px;">
+                  <!-- SVGs drawn in app.js -->
+                </div>
+              </div>
+
+              <!-- Records List -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Clinical Files & Lab Records (Interactive - Click to Read Notes)</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <div class="admission-row" id="record-card-1" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 12px; border-radius: var(--radius-md); display: flex; justify-content: space-between; align-items: center; transition: var(--transition-smooth);">
+                    <div>
+                      <h5 style="font-size: 0.85rem; font-weight: 700;">Metabolic Blood Panel</h5>
+                      <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px;">Uploaded: June 21, 2026 &bull; HbA1c: 8.5% &bull; Glucose: 214 mg/dL</p>
+                    </div>
+                    <button class="status-badge observation" style="cursor: pointer; border: none;" onclick="viewPatientRecord('rec-1')">Read Notes</button>
+                  </div>
+                  <div class="admission-row" id="record-card-2" style="background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 12px; border-radius: var(--radius-md); display: flex; justify-content: space-between; align-items: center; transition: var(--transition-smooth);">
+                    <div>
+                      <h5 style="font-size: 0.85rem; font-weight: 700;">Active Prescription Log</h5>
+                      <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 2px;">Metformin 500mg daily &bull; Lisinopril 10mg daily</p>
+                    </div>
+                    <button class="status-badge stable" style="cursor: pointer; border: none;" onclick="viewPatientRecord('rec-2')">Details</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- AI Symptom Triage Checker -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">AI Symptom Triage Checker</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 12px;">
+                  <p style="font-size: 0.8rem; color: var(--text-secondary);">Select current symptoms for real-time diagnostic triage advice:</p>
+                  <div class="checker-grid">
+                    <label class="checker-item">
+                      <input type="checkbox" id="symp-dizzy"> Dizziness
+                    </label>
+                    <label class="checker-item">
+                      <input type="checkbox" id="symp-thirst"> Extreme Thirst
+                    </label>
+                    <label class="checker-item">
+                      <input type="checkbox" id="symp-vision"> Blurred Vision
+                    </label>
+                    <label class="checker-item">
+                      <input type="checkbox" id="symp-fatigue"> Chronic Fatigue
+                    </label>
+                  </div>
+                  <button class="premium-btn premium-btn-primary" id="btn-pat-run-triage" style="margin-top: 6px;">Evaluate Symptoms</button>
+                  
+                  <div id="pat-triage-output" style="display:none; padding: 12px; border-radius: var(--radius-md); border: 1px solid var(--border-color); font-size: 0.8rem; line-height: 1.4; margin-top: 8px;">
+                    <!-- Output injected dynamically -->
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Grid -->
+            <div class="col-4" style="display: flex; flex-direction: column; gap: 1.5rem;">
+              
+              <!-- Patient Vitals Logger -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Vitals Telemetry Logger</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                  <div class="premium-input-group">
+                    <label>Fasting Blood Sugar (mg/dL)</label>
+                    <input type="number" class="premium-input" id="pat-log-glucose" placeholder="e.g. 110">
+                  </div>
+                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                    <div class="premium-input-group">
+                      <label>Systolic BP (mmHg)</label>
+                      <input type="number" class="premium-input" id="pat-log-sysbp" placeholder="e.g. 130">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Diastolic BP (mmHg)</label>
+                      <input type="number" class="premium-input" id="pat-log-diabp" placeholder="e.g. 80">
+                    </div>
+                  </div>
+                  <button class="premium-btn premium-btn-yellow" id="btn-pat-log-vitals" style="margin-top: 6px;">Log Vitals</button>
+                </div>
+              </div>
+
+              <!-- Patient Details Editor -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Edit Personal Profile</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                  <div class="premium-input-group">
+                    <label>Profile Full Name</label>
+                    <input type="text" class="premium-input" id="edit-pat-profile-name" value="Emily Thorne">
+                  </div>
+                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                    <div class="premium-input-group">
+                      <label>Age (Yrs)</label>
+                      <input type="number" class="premium-input" id="edit-pat-profile-age" value="44">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Weight (kg)</label>
+                      <input type="number" class="premium-input" id="edit-pat-profile-weight" value="81">
+                    </div>
+                  </div>
+                  <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                    <div class="premium-input-group">
+                      <label>Height (cm)</label>
+                      <input type="number" class="premium-input" id="edit-pat-profile-height" value="168">
+                    </div>
+                    <div class="premium-input-group">
+                      <label>Blood Type</label>
+                      <select class="premium-select" id="edit-pat-profile-bloodtype">
+                        <option value="A+">A+</option>
+                        <option value="A-">A-</option>
+                        <option value="O+">O+</option>
+                        <option value="O-">O-</option>
+                        <option value="B+">B+</option>
+                        <option value="AB+">AB+</option>
+                      </select>
+                    </div>
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Known Allergies</label>
+                    <input type="text" class="premium-input" id="edit-pat-profile-allergies" value="Penicillin, Gluten">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Primary Attending Doctor</label>
+                    <input type="text" class="premium-input" id="edit-pat-profile-doctor" value="Dr. Julian Schmidt">
+                  </div>
+                  <div class="premium-input-group">
+                    <label>Daily Activity (Minutes)</label>
+                    <input type="number" class="premium-input" id="edit-pat-profile-activity" value="30">
+                  </div>
+                  <button class="premium-btn premium-btn-yellow" id="btn-save-pat-profile" style="margin-top: 6px;">
+                    Save Profile Changes
+                  </button>
+                </div>
+              </div>
+
+              <!-- Prescription Checklist -->
+              <div class="glass-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">Daily Dosage Checklist</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 8px;">
+                  <label style="display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 10px; border-radius: var(--radius-md); font-size: 0.8rem; font-weight: 700; cursor: pointer;">
+                    <span>Metformin 500mg (Dinner)</span>
+                    <input type="checkbox" checked style="width: 18px; height: 18px; accent-color: var(--accent-green);">
+                  </label>
+                  <label style="display: flex; align-items: center; justify-content: space-between; background: rgba(255,255,255,0.02); border: 1px solid var(--border-color); padding: 10px; border-radius: var(--radius-md); font-size: 0.8rem; font-weight: 700; cursor: pointer;">
+                    <span>Lisinopril 10mg (Morning)</span>
+                    <input type="checkbox" checked style="width: 18px; height: 18px; accent-color: var(--accent-green);">
+                  </label>
+                </div>
+              </div>
+
+              <!-- AI Companion Chatbot -->
+              <div class="glass-card" style="border-color: var(--accent-blue);" id="patient-chatbot-card">
+                <div class="card-header-bar">
+                  <div class="card-header-title">AI Companion Chat</div>
+                </div>
+                <div style="display: flex; flex-direction: column; height: 180px; justify-content: space-between;">
+                  <div id="pat-companion-log" style="flex: 1; overflow-y: auto; font-size: 0.75rem; display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px;">
+                    <div style="background-color: rgba(255,255,255,0.02); padding: 8px; border: 1px solid var(--border-color); border-radius: var(--radius-md);">
+                      <strong>Companion:</strong> Hello Emily! Ask me anything about prescriptions, glucose logs, or healthy nutrition.
+                    </div>
+                  </div>
+                  <div style="display: flex; gap: 6px;">
+                    <input type="text" id="pat-companion-input" placeholder="Ask about sugar levels..." style="flex: 1; background: rgba(0,0,0,0.2); border: 1px solid var(--border-color); padding: 6px 10px; border-radius: var(--radius-md); font-size: 0.75rem; color: white; outline: none;">
+                    <button class="premium-btn premium-btn-primary" id="btn-pat-companion-send" style="padding: 6px 12px; box-shadow: none; font-size: 0.7rem;">Send</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Appointments desk -->
+              <div class="glass-card" style="background: black;">
+                <h4 style="font-family: var(--font-display); font-size: 0.9rem; font-weight: 700;">Telehealth Hub</h4>
+                <p style="font-size: 0.75rem; color: var(--text-secondary); margin-top: 4px;">Book, launch video consultations, or message nurses.</p>
+                <div style="display: flex; flex-direction: column; gap: 6px; width: 100%; margin-top: 10px;">
+                  <button class="premium-btn premium-btn-yellow" style="width: 100%; font-size: 0.7rem; padding: 8px; box-shadow: none;" onclick="alert('Scheduling next clinical followup consult...')">Book Appointment</button>
+                  <button class="premium-btn premium-btn-secondary" style="width: 100%; font-size: 0.7rem; padding: 8px; box-shadow: none;" onclick="alert('Starting secure HIPAA telehealth consultation portal...')">Launch Video Visit</button>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       MODAL FOR PATIENT DETAILED MEDICAL REPORT EXPLANATION
+       ======================================================== -->
+  <div class="modal-overlay" id="modal-patient-record-details" style="position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(0,0,0,0.85); backdrop-filter: blur(8px); z-index: 1000; display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: var(--transition-smooth);">
+    <div class="glass-card" style="width: 550px; max-width: 90%; border-color: var(--accent-blue); background: var(--bg-secondary);">
+      <div class="card-header-bar">
+        <h3 id="record-detail-modal-title">Record File Analysis</h3>
+        <button class="premium-btn premium-btn-secondary" style="padding: 4px 10px; font-size: 0.85rem;" onclick="closeModal('modal-patient-record-details')">&times;</button>
+      </div>
+      <div id="record-detail-modal-body" style="font-size: 0.85rem; line-height: 1.5; display: flex; flex-direction: column; gap: 12px; padding: 10px 0;">
+        <!-- Loaded dynamically -->
+      </div>
+      <div style="display: flex; gap: 10px; justify-content: flex-end; margin-top: 10px;">
+        <button class="premium-btn premium-btn-yellow" onclick="closeModal('modal-patient-record-details')">Acknowledge</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================================
+       HIDDEN PRINT WRAPPER FOR HOSPITAL FORMAT PDF GENERATION
+       ======================================================== -->
+  <div id="print-report-wrapper">
+    <div class="hospital-report-sheet">
+      <div class="hospital-header">
+        <div>
+          <h2>MediFlow Clinical Hospital Report</h2>
+          <p id="print-facility-name">Cardio-Metabolic Division, St. Jude Hospital</p>
+        </div>
+        <div style="text-align: right;">
+          <p><strong>REPORT REF:</strong> <span id="print-report-ref">#MFLOW-904-2026</span></p>
+          <p><strong>DATE:</strong> 2026-06-23</p>
+        </div>
+      </div>
+
+      <div class="patient-meta-grid">
+        <div>
+          <p><strong>PATIENT NAME:</strong> <span id="print-patient-name">Emily Thorne</span></p>
+          <p><strong>DATE OF BIRTH:</strong> <span id="print-patient-dob">1982-11-14</span></p>
+        </div>
+        <div style="text-align: right;">
+          <p><strong>ATTENDING CLINICIAN:</strong> <span id="print-doctor-name">Dr. Julian Schmidt, MD</span></p>
+          <p><strong>SECURITY ID:</strong> AES-256 SECURED</p>
+        </div>
+      </div>
+
+      <div class="print-section-title">1. Extracted Diagnostic Telemetry</div>
+      <table class="print-table">
+        <thead>
+          <tr>
+            <th>Diagnostic Biomarker</th>
+            <th>Observed Value</th>
+            <th>Reference Standard</th>
+            <th>Telemetry Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fasting Glucose</td>
+            <td><span id="print-val-glucose">214 mg/dL</span></td>
+            <td>&lt; 140 mg/dL</td>
+            <td><strong>CRITICAL HIGH</strong></td>
+          </tr>
+          <tr>
+            <td>HbA1c Concentration</td>
+            <td><span id="print-val-hba1c">8.5%</span></td>
+            <td>&lt; 5.7%</td>
+            <td><strong>CRITICAL HIGH</strong></td>
+          </tr>
+          <tr>
+            <td>Blood Pressure</td>
+            <td><span id="print-val-bp">148/95 mmHg</span></td>
+            <td>&lt; 120/80 mmHg</td>
+            <td><strong>STAGE 2 ELEVATED</strong></td>
+          </tr>
+          <tr>
+            <td>eGFR Rate (Renal Baseline)</td>
+            <td><span id="print-val-egfr">58 mL/min</span></td>
+            <td>&gt; 90 mL/min</td>
+            <td><strong>MILD KIDNEY STRAIN</strong></td>
+          </tr>
+          <tr>
+            <td>Ferritin Level</td>
+            <td><span id="print-val-ferritin">12 ng/mL</span></td>
+            <td>24 - 336 ng/mL</td>
+            <td><strong>CRITICAL LOW</strong></td>
+          </tr>
+          <tr>
+            <td>B-Type Natriuretic Peptide (BNP)</td>
+            <td><span id="print-val-bnp">420 pg/mL</span></td>
+            <td>&lt; 100 pg/mL</td>
+            <td><strong>CRITICAL HIGH</strong></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="print-section-title">2. Clinical Evaluation Narrative & Diagnosis</div>
+      <div class="print-narrative" id="print-narrative-content">
+        Patient presents severe chronic glycemic stress indicating active progression of Type 2 Diabetes. Concurrent Stage 2 Hypertension exacerbates cardiovascular hazard profiling. Nephropathy markers warrant early diagnostic screening.
+      </div>
+
+      <div class="print-section-title">3. Model Verification & Compliance</div>
+      <div class="print-narrative">
+        This document constitutes a certified health record output from the MediFlow Clinical Decision Support vector system. Decryption keys verified under HIPAA security protocols.
+      </div>
+
+      <div class="signatures-grid">
+        <div class="sig-line">
+          MediFlow AI Signature Key
+        </div>
+        <div class="sig-line">
+          Attending Doctor Verification
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

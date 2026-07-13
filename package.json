@@ -1,0 +1,17 @@
+{
+  "name": "mediflow-ai",
+  "version": "1.0.0",
+  "description": "Futuristic AI-powered healthcare management dashboard",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx concurrently \"python backend/manage.py runserver 8000\" \"npm run dev --prefix frontend\""
+  },
+  "keywords": [
+    "healthcare",
+    "dashboard",
+    "ai",
+    "saas"
+  ],
+  "author": "MediFlow AI Team",
+  "license": "UNLICENSED"
+}
