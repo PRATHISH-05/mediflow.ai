@@ -1,0 +1,8 @@
+
+--- Exception at 2026-07-25T19:12:50.419318+00:00 ---
+Traceback (most recent call last):
+  File "C:\Users\kavin\mediflow.ai\backend\apps\rag_system\views.py", line 163, in post
+    from apps.ai_agent.agent import CustomAgentExecuter
+  File "C:\Users\kavin\mediflow.ai\backend\apps\ai_agent\agent.py", line 4, in <module>
+    from langchain.prompts import ChatPromptTemplate, MessagesPlaceholder
+ModuleNotFoundError: No module named 'langchain.prompts'

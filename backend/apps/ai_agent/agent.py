@@ -1,7 +1,12 @@
 import os
 import json
 from pathlib import Path
-from langchain.prompts import ChatPromptTemplate, MessagesPlaceholder
+
+try:
+    from langchain_core.prompts import ChatPromptTemplate, MessagesPlaceholder
+except ImportError:
+    from langchain.prompts import ChatPromptTemplate, MessagesPlaceholder
+
 from langchain_openai import ChatOpenAI
 from langchain_core.messages import BaseMessage, ToolMessage, HumanMessage, AIMessage
 from langchain_core.runnables import RunnableSerializable
